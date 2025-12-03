@@ -1,0 +1,1 @@
+# Terri-Quintel-Astrology-Assessment
